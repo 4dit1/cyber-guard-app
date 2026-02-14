@@ -1,6 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CyberGuard App
 
-## Getting Started
+> ⚠️ **Important Deployment Step**: 
+> 1. Go to your GitHub Repository Settings.
+> 2. Navigate to **Pages** (left sidebar).
+> 3. Under **Build and deployment**, change **Source** to **GitHub Actions**.
+> 4. Go to **Actions** -> **General** (left sidebar).
+> 5. Scroll down to **Workflow permissions** and select **Read and write permissions**.
+> 6. Click **Save**.
+
+This is a Next.js project bootstrapped with `create-next-app`.
+
+## Deployment Status
+Live Demo: [https://4dit1.github.io/cyber-guard-app/](https://4dit1.github.io/cyber-guard-app/)
+
 
 First, run the development server:
 
