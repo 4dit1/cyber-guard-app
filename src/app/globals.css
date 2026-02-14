@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  /* Cyber Theme Colors */
+  --background: #0a0a0f;
+  --foreground: #ededed;
+
+  --primary: #00f3ff;
+  --primary-foreground: #000000;
+
+  --secondary: #00ff9d;
+  --secondary-foreground: #000000;
+
+  --accent: #ff003c;
+  --accent-foreground: #ffffff;
+
+  --muted: #1a1a2e;
+  --muted-foreground: #8892b0;
+
+  --card: rgba(255, 255, 255, 0.03);
+  --card-foreground: #ededed;
+
+  --border: rgba(0, 243, 255, 0.2);
+
+  /* Radii */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  /* Fonts */
+  --font-inter: 'Inter', sans-serif;
+  --font-orbitron: 'Orbitron', sans-serif;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-orbitron);
+
+  /* Custom animations (simplified for v4 safety) */
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Glassmorphism Utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-xl);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  border-color: var(--primary);
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.2);
+}
+
+/* Neon Text */
+.text-neon-cyan {
+  text-shadow: 0 0 5px rgba(0, 243, 255, 0.7);
+}
+
+.text-neon-green {
+  text-shadow: 0 0 5px rgba(0, 255, 157, 0.7);
+}
